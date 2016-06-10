@@ -5,7 +5,8 @@
  * Watched the other guys develop http://xeen.wikia.com/ **This monuments work, by other people, is the real hero;** openXeen just stands on its shoulders.
  * I created a c# application that was the foundation of a xeenEngine. It never saw a public release.
 
-![Xeen World Viewer](doco/Dev History/historical_csharp.png?raw=true "Old C# Platform.")
+![Xeen World Viewer](doco/Dev%20History/historical_csharp.png?raw=true "Old C# Platform.")
+![Old C# Application](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/historical_csharp.png)
  * Development stopped (I think I became interested In arduinos or something).
 
 
