@@ -1,6 +1,9 @@
-#Welcome to the OpenXeen wiki!
-
-##Getting Started
+# Welcome to the OpenXeen wiki!
+This is general notes for running the game and developing plugins.  
+  
+I am in the process of finalising a plugin architecture for openXeen. The game is designed from the ground up to be completely moddable. You should be able to make a Mod for anything from a cellphone GUI adaptation; to a complete render engine port. Please look into accomplishing what you want via a MOD, before forking this project. If you can't achieve what Mod wise, contact me; I may be happy to increase the modding capacity of the game.
+  
+# Getting Started
 To setup openXeen to play xeen:
 * Checkout openXeen
 * Copy your xeen files into same folder you put openXeen in.
@@ -8,9 +11,9 @@ To setup openXeen to play xeen:
 
 This is a bit complicated for most, it will get better as openXeen develops.
 
-##Code Layout
+#Code Layout
 
-##General Notes
+## General Notes
 * The code is designed to allow for for graphics renderer plugins.  
   * Al rendering is performed by placing sprites into an ISceneComposition collection.
   * The renderer is then responsible for displaying those sprites.
@@ -23,3 +26,10 @@ This is a bit complicated for most, it will get better as openXeen develops.
   * A Game is your characters, gold and items.
   * A world is the place you visit, or more precisely the version of MaM you are currently in.
      * NB: A world brings all your graphics...
+  
+
+## Proxy files
+
+For the purposes of moding, the openXeen extracts all data in the original ccFiles to a proxy file.
+ * eg, CAVE.SKY becomes dark_cc_proxy\SKY Files\CAVE.SKY.PNG
+ * To make a MOD (called MYMOD), create dark_cc_proxy\SKY Files\CAVE.SKY.MYMOD.PNG
