@@ -1,5 +1,8 @@
 # Welcome to the OpenXeen wiki!
 This is general notes for running the game and developing plugins.  
+
+** This project is very new, and I have very little spare time. **
+** It is not yet playable, Check back around the end of 2016 If you want to see a game **
   
 I am in the process of finalising a plugin architecture for openXeen. The game is designed from the ground up to be completely moddable. You should be able to make a Mod for anything from a cellphone GUI adaptation; to a complete render engine port. Please look into accomplishing what you want via a MOD, before forking this project. If you can't achieve what Mod wise, contact me; I may be happy to increase the modding capacity of the game.
   
