@@ -11,5 +11,5 @@
 
 # Current (prior to github)
  * Late April 2016, I Moved to Canberra. Decided to do some hobby code.
- * Picked up xeen and extracted a sprite...
+ * Picked up xeen and extracted a sprite...  
 ![First Sprite](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/000_MON.png)
