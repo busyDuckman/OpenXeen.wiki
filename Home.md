@@ -25,7 +25,7 @@ This is a bit complicated for most, it will get better as openXeen develops.
    * Classes beginning with MaM (eg: MaMSprite) are generic to all "Might and Magic" Games.
    * Classes beginning with WoX (eg: WoXSprite) are specialised implementations for the "World of Xeen" (MaM IV to MaM V) engines.
   
-* The code separates the concept of a _game_ from the concept of a _world+.
+* The code separates the concept of a _game_ from the concept of a _world_.
   * A Game is your characters, gold and items.
   * A world is the place you visit, or more precisely the version of MaM you are currently in.
      * NB: A world brings all your graphics...
