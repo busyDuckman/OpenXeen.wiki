@@ -19,8 +19,10 @@
   
  * June 2016, Starting to thing in java gain! (maybe that's not a good thing). Got a hud up and going, because the frontend was lacking due to developing the backend.  
 ![HUD](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen2.png)
-  
+
+# Current (since joining github)    
  * June 2016, sky in place, Commit to GIT; hopefully making the code public forces me to keep the code base presentable.  
 ![Sky](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen3.png)
   
-
+ * June 2016, Map support is a focus, Sprites are being organised, MM4 now supported.
+![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen4.png)
