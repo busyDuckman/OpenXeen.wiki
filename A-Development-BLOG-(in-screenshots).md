@@ -29,3 +29,6 @@
   
  * June 2016, Some map support is working, mini-map is now renderable.
 ![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen5.png)
+
+ * June (19th) 2016, Screen buddies and other important things.
+![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen6.png)
