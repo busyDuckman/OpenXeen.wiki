@@ -26,3 +26,6 @@
   
  * June 2016, Map support is a focus, Sprites are being organised, MM4 now supported.
 ![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen4.png)
+  
+ * June 2016, Some map support is working, mini-map is now renderable.
+![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen5.png)
