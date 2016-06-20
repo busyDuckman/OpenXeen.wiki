@@ -32,3 +32,6 @@
 
  * June (19th) 2016, Screen buddies and other important things.
 ![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen6.png)
+
+ * June (21st) 2016, Hello Adventurers.
+![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen7.png)
