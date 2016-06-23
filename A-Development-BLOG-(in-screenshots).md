@@ -36,5 +36,5 @@
  * June (21st) 2016, Hello Adventurers.
 ![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen7.png)
   
- * June (21st) 2016, Able to render a ground surface tile.
+ * June (23rd) 2016, Able to render a ground surface tile.
 ![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen8.png)
