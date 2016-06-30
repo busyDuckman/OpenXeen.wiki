@@ -38,3 +38,6 @@
   
  * June (23rd) 2016, Able to render a ground surface tile.
 ![MM4](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen8.png)
+
+ * June (30th) 2016, Able to move around a map.
+![Map](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen9.png)
