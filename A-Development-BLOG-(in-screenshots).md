@@ -17,7 +17,7 @@
  * May 2016, game infrastructure is evolving, sprites are animated, a vision for the architecture now exists.  
 ![Animated Sprite](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen.png)
   
- * June 2016, Starting to thing in java gain! (maybe that's not a good thing). Got a hud up and going, because the frontend was lacking due to developing the backend.  
+ * June 2016, Starting to think in java again! (maybe that's not a good thing). Got a hud up and going, because the frontend was lacking due to developing the backend.  
 ![HUD](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen2.png)
 
 # Current (since joining github)    
