@@ -41,3 +41,6 @@
 
  * June (30th) 2016, Able to move around a map.
 ![Map](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen9.png)
+
+ * June (30th) 2016, Able to walk around the whole darkside map.
+![Map](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen10.png)
