@@ -55,5 +55,5 @@ What I also need to do Is audit how much time I spend on what. Which is where th
 What I learnt:
  - 1/3 of the code is concerned with reading and loading files contained in the .cc archives (reds)
  - 1/3 of the code is 'toolbox code' (oranges), stuff that is not relevant to xeen, and ideally would have been provided by java or a 3rd party library.
- - 1/6 is in game mechanics (blues), arguably this is an over investment in mechanics early on. But I am priotitising having a 'game' by the end of the year, not a tech demo.
- - 1/6 is in rendering (greens). The rendering code has been kept as simple as possible. I love to write rendering engines, and know this is a trap. You spend far too much time on rendering 'goodies', then your engine was build without respect to the actual game (because the game did not exist yet) and you have nothing to show in your render. Your'e exhausted, and sometimes coded into a corner.
+ - 1/6 is in game mechanics (blues), arguably this is an over investment in mechanics early on. But I am prioritising having a 'game' by the end of the year, not a tech demo.
+ - 1/6 is in rendering (greens). The rendering code has been kept as simple as possible. I love to write rendering engines, and know this is a trap. You spend far too much time on rendering 'goodies', then your engine was built without respect to the actual game (because the game did not exist yet) and you have nothing to show in your render. Your'e exhausted, and sometimes coded into a corner.
