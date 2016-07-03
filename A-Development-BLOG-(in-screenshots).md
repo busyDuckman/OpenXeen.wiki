@@ -46,8 +46,7 @@
 ![Map](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen10.png)
 
  * __July (2nd) First release - v0.1.0 alpha.__  
-![Chart](https://raw.githubusercontent.com/busyDuckman/OpenXeen/master/doco/Dev%20History/loc_chart_v0_1.png]
-![Chart](https://raw.githubusercontent.com/busyDuckman/OpenXeen/master/doco/Dev%20History/loc_chart_v0_1_small.png)
+![Chart](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/loc_chart_v0_1_small.png)
 With this first release I wanted to take stock of where the code is at, where I am heading and what my time is being spent on. I have a job and a family, so openXeen is largely coded in at night or when I can grab 5 minutes. This forces me to code in a manor 'resistant to interruptions' (finish one logical area at a time, use a fully thought out architecture). 
   
 What I also need to do Is audit how much time I spend on what. Which is where this line of code by package breakdown comes into play.
