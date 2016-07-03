@@ -8,15 +8,15 @@
 | Wizard Eye  | Map View  | Functional | No time of day support yet |          |
 | Player Views  | HUD  | In Progress | Rendering, but not fully linked to party |          |
 | Screen Helpers  | HUD  | In Progress | Rendering, but not linked to game |          |
-| Animations  | Game  | NO |  |          |
-| Load Screen | Game  | NO |  |          |
-| Game Scripting  | Game  | NO |  |          |
+| Animations  | Game  | No |  |          |
+| Load Screen | Game  | No |  |          |
+| Game Scripting  | Game  | No |  |          |
 | Game rule-set | Game  | In Progress |  |          |
-| UI Dialogues | Game  | NO |  |          |
-| Stores | Game  | NO |  |          |
-| Mirrors | Game  | NO |  |          |
-| Travel between maps | Game  | NO |  |          |
-| Combat | Game  | NO |  |          |
+| UI Dialogues | Game  | No |  |          |
+| Stores | Game  | No |  |          |
+| Mirrors | Game  | No |  |          |
+| Travel between maps | Game  | No |  |          |
+| Combat | Game  | No |  |          |
 | Sprites   | Files  | Done | Stable |          |
 | Music   | Files  | In progress | Stalled |          |
 | Sounds  | Files  | Done | Stable, not ideal | Need to remove ffmpeg dependency to convert Voc to Wav. |
