@@ -51,7 +51,7 @@ See full [full size version](https://raw.githubusercontent.com/busyDuckman/OpenX
   
 With this first release I wanted to take stock of where the code is at, where I am heading and what my time is being spent on. I have a job and a family, so openXeen is largely coded in at night or when I can grab 5 minutes. This forces me to code in a manor 'resistant to interruptions' (finish one logical area at a time, use a fully thought out architecture). 
   
-What I also need to do Is audit how much time I spend on what. Which is where this line of code by package breakdown comes into play.
+What I also need to do Is audit how much time I spend on what. Which is where this line of code by package breakdown comes into play. It breaks my 8.8k lines of code down, telling me where my effort has been spent. I aim to update this graph at every delivery milestone.
 What I learnt:
  - 1/3 of the code is concerned with reading and loading files contained in the .cc archives (reds)
  - 1/3 of the code is 'toolbox code' (oranges), stuff that is not relevant to xeen, and ideally would have been provided by java or a 3rd party library.
