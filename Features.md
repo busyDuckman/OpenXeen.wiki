@@ -1,4 +1,4 @@
-| Feature   | Catagory | Implemented | Status       | Planned  |
+| __Feature__   | __Catagory__ | __Implemented__ | __Status__       | __Planned__  |
 |-----------|----------|-------------|--------------|----------|
 | Surfacces | 3D View  | Yes         | Stable       |          |
 | Walls     | 3D View  | No          |              | Aug - 16 |
