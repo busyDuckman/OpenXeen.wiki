@@ -12,7 +12,8 @@ Basically I use a __"hack and clean"__ approach:
   - A code review is conducted, and things abrought up to a certain standard.  
   - Code is documented.  
   - This is done circa 1-2 months after the file has not been touched in a while.   
-  - I do this because the bits I get stuck on re-reading my own code; are the parts most important to have well documented.   
+  - I do this because the bits I get stuck on re-reading my own code; are the parts most important to have well documented. 
   - It also allows me to look at my own software decisions with fresh eyes.  
   
  - A 'clean' file __MUST__ remain clean and of a high standard from that point on.
+  - NB: Licence text / code header is normally not inserted until the clean is done. This is a good way to tell if a file is clean.
