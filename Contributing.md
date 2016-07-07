@@ -14,5 +14,5 @@ Basically I use a __"hack and clean"__ approach:
   - This is done circa 1-2 months after the file has not been touched in a while.   
   - I do this because the bits I get stuck on re-reading my own code; are the parts most important to have well documented.   
   - It also allows me to look at my own software decisions with fresh eyes.  
-
- - A 'clean' file MUST remain clean and of a high standard from that point on.
+  
+ - A 'clean' file __MUST__ remain clean and of a high standard from that point on.
