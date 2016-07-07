@@ -1,5 +1,7 @@
 
-I program my pet projects; differently to how I manage normal software development; thought I should explain so contributers will understand what is going on. Basically I use a "hack and clean" approach.
+I program my pet projects; differently to how I manage normal software development; thought I should explain so contributors will understand what is going on.  
+  
+Basically I use a __"hack and clean"__ approach:  
 
 - During the "Hack" - The code starts out poorly documented and does what is needed to work.  
   - Its OK to be ugly (permission to hack).  
