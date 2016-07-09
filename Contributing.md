@@ -1,7 +1,7 @@
-# Development  
+### Development  
 Development is done on dev, and pushed to master when dev is stable.  
   
-# Workflow  
+### Workflow  
 I program my pet projects; differently to how I manage normal software development; thought I should explain so contributors will understand what is going on.  
   
 Basically I use a __"hack and clean"__ approach:  
