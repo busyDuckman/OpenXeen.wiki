@@ -6,7 +6,7 @@ Mods:
  - [respawn mod](http://www.jeffludwig.com/xeen/download.php)
 
 Xeen Info Gneral:
- - Wiki of xeen formats 
+ - Xeen Wiki:   http://xeen.wikia.com/wiki/Xeen_Wiki
  - CC file format:   http://rewiki.regengedanken.de/wiki/.CC
  - MM3 CC file:   http://rewiki.regengedanken.de/wiki/MM3.CC
  - MM3 CC file LHZ compression:   http://blog.rewolf.pl/blog/?p=1202
