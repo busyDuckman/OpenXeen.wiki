@@ -18,12 +18,12 @@ Xeen Cluebooks
  - MM3:   http://www.abandonia.com/files/extras/25850_game_extra_1.pdf
  - WoX:   http://www.abandonia.com/files/extras/26962_Extra%20document_Cluebooks.zip
 
-MM3 Ports
+MM3 Releases
  - DOS:   http://www.abandonia.com/en/games/1035/Might+and+Magic+III+-+Isles+of+Terra.html
  - Amiga:   http://www.lemonamiga.com/?game_id=3142
  - SNES
 
-WoX Ports
+WoX Releases
  - Dos:   http://www.abandonia.com/en/games/482/Might+and+Magic+IV+and+V+-+World+Of+Xeen.html
  - Mac:   
  - PC-98 
@@ -34,6 +34,14 @@ WoX Ports
 Reference Code
  - LHZ  https://github.com/rwfpl/rewolf-mm3-dumper
  - Xbr 
+  
+Other WoX Engines:
+ - DeamMasters engine in scumvm Xeen https://github.com/dreammaster/scummvm/tree/xeen  and https://github.com/roguevm/roguevm/find/xeen
 
 Articles on the History of MaM
- - 5 pages covering the series:   http://www.hardcoregaming101.net/mightandmagic/mightandmagic3.htm
+ - 5 pages covering the series:   http://www.hardcoregaming101.net/mightandmagic/mightandmagic3.htm  
+  
+Reverse Engineering Dos Games:  
+ - A good primer http://wiki.scummvm.org/index.php/HOWTO-Reverse_Engineering
+ - Dosbox 0.74 debug build:  http://source.dosbox.com/dosbox-74-debug.exe
+ - Bridging IRA to dosbox https://github.com/wjp/idados
