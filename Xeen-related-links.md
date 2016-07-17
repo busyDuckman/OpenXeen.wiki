@@ -36,7 +36,7 @@ Reference Code
  - Xbr 
   
 Other WoX Engines:
- - DeamMasters engine in scumvm Xeen https://github.com/dreammaster/scummvm/tree/xeen  and https://github.com/roguevm/roguevm/find/xeen
+ - DeamMasters Xeen engine in scumvm https://github.com/dreammaster/scummvm/tree/xeen  and https://github.com/roguevm/roguevm/find/xeen
 
 Articles on the History of MaM
  - 5 pages covering the series:   http://www.hardcoregaming101.net/mightandmagic/mightandmagic3.htm  
