@@ -65,18 +65,19 @@ What I learnt:
 ![MM3](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen11.png)
 
 ***  
- * July (17th) 2016, Basic support for MM3.
+# July (17th) 2016, Reverse engineering the MM3.
 So I hope this provides some info on the elusive MM4 palette (no palate like file in the .cc).
 
-vga mode 13h... we meet again. 
+VGA mode 13h my old friend, we meet again (Haven't touched this since the 90's).   
+  
 IIRC you would outb 0x3C8 a palate index then outb 0x3C9 Three times red (0-63) green (0-63) blue (0-63).
 Then I think the palate index increments and you just outb 0x3C9 till you have loaded your pallate segment.
-AFAIK this altered the vga output on the fly... output for that index changed mid screen refresh if you were not careful.
-
+AFAIK this altered the vga output on the fly... output for that index changed mid screen refresh if you were not careful.  
+  
 Think this altered a DAC chip's settings. Not sure on the maths of how the DAC worked. 63 (11 1111) << 2 == (1111 1100). 
 So full intensity is not reached. I programmed a shift that repeated bit 0, rather than padding 0's. Comparing to dosbox
-emulation of mm3 this generated a less grimy looking result. Not sure which is correct, will have to consult the pink shirt book.
-
+emulation of mm3 this generated a less grimy looking result. Not sure which is correct, will have to consult the pink shirt book.  
+  
 Anyway to get the palette, I ran dosbox debug and logged the first million cpu instructions loading and playing xeen. 
 Pretty soon I had filled a 4bg file and exited. 
     grep -i 'out' LOGCPU.TXT 
