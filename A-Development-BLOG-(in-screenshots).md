@@ -70,13 +70,17 @@ So I hope this provides some info on the elusive MM4 palette (no palate like fil
 
 VGA mode 13h my old friend, we meet again (Haven't touched this since the 90's).   
   
-IIRC you would outb 0x3C8 a palate index then outb 0x3C9 Three times red (0-63) green (0-63) blue (0-63).
+IIRC you would outb 0x3C8 a palette index then outb 0x3C9 Three times red (0-63) green (0-63) blue (0-63).
 Then I think the palate index increments and you just outb 0x3C9 till you have loaded your pallate segment.
 AFAIK this altered the vga output on the fly... output for that index changed mid screen refresh if you were not careful.  
   
-Think this altered a DAC chip's settings. Not sure on the maths of how the DAC worked. 63 (11 1111) << 2 == (1111 1100). 
-So full intensity is not reached. I programmed a shift that repeated bit 0, rather than padding 0's. Comparing to dosbox
-emulation of mm3 this generated a less grimy looking result. Not sure which is correct, will have to consult the pink shirt book.  
+I think the palette entries originally altered a DAC chip's settings (presumably its now emulated via a buffer). Not sure on the maths of how the DAC worked.  
+  - The highest rgb intensity value was 63, but on a modern display its 255  
+  - However 63 (11 1111) << 2 == 252 (1111 1100). 
+  - So full VGA mode 13h intensity is less than 255 under standard shift operations.
+  - I programmed a shift that repeated the bit at position 0, rather than padding 0's.
+  - Comparing to the dosbox emulation of mm3, this generated a less grimy looking result.
+  - Not sure which is correct, will have to consult the [pink shirt book](https://en.wikipedia.org/wiki/Peter_Norton#/media/File:Norton_Guide_to_PC_VGA.jpg).  
   
 Anyway to get the palette, I ran dosbox debug and logged the first million cpu instructions loading and playing xeen. 
 Pretty soon I had filled a 4bg file and exited. 
