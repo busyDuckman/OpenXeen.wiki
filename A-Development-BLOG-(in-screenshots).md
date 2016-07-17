@@ -97,7 +97,7 @@ Looking back in the 4gb file I find all the code around what I grep'd, and it is
     9AF9:00001205  out  dx,al   EAX:00000000 EBX:000003C8 ECX:00000010 EDX:000003C9 ESI:0000003D EDI:00000336 EBP:000001BB ESP:0000FF98 DS:9AF9 ES:9AF9 FS:0000 GS:0000 SS:1A7D CF:0 ZF:0 SF:1 OF:0 AF:0 PF:1 IF:1
 
   
-But I now know palette code is located 9AF9:11F4
+But I now know the palette setting code is located 9AF9:11F4
 Assuming there are palette fades etc, I use the breakpoint feature of dosbox debug... and catch it every time.
 Yep, lots of screen fades.
 I hit resume often, to get through the intro, and load a game. Before the last fade up finishes I log the output again.
