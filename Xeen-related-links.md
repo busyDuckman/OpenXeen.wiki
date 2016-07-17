@@ -45,3 +45,4 @@ Reverse Engineering Dos Games:
  - A good primer http://wiki.scummvm.org/index.php/HOWTO-Reverse_Engineering
  - Dosbox 0.74 debug build:  http://source.dosbox.com/dosbox-74-debug.exe
  - Bridging IRA to dosbox https://github.com/wjp/idados
+ - Driving the dosbox debugger: http://www.vogons.org/viewtopic.php?t=3944
