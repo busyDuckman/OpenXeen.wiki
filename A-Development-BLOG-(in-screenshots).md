@@ -65,16 +65,13 @@ What I learnt:
 ![MM3](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen11.png)
 
 ***  
-# July (17th) 2016, Reverse engineering the MM3.
-So I hope this provides some info on the elusive MM4 palette (no palate like file in the .cc).
-
-VGA mode 13h my old friend, we meet again (Haven't touched this since the 90's).   
+# July (17th) 2016, Reverse engineering MM3.
+The MM3 palette was pretty elusive, as there was no palate like file in the .cc. This meant I would have to examine the programs execution to find the palette being loaded into the video card.  
   
-IIRC you would outb 0x3C8 a palette index then outb 0x3C9 Three times red (0-63) green (0-63) blue (0-63).
-Then I think the palate index increments and you just outb 0x3C9 till you have loaded your pallate segment.
-AFAIK this altered the vga output on the fly... output for that index changed mid screen refresh if you were not careful.  
+## VGA mode 13h my old friend, we meet again (Haven't touched this since the 90's). 
+Jogging my memory with some old code, I found the 'normal way' the alter mode 13h's palette. You would outb 0x3C8 a palette index then outb 0x3C9 Three times red (0-63) green (0-63) blue (0-63). Then I think the palate index increments and you just outb 0x3C9 till you have loaded your palette segment. AFAIK this altered the vga output on the fly... output for that index changed mid screen refresh if you were not careful. This could also be accomplished via a bios call, but those were slow and you had to achieve these alterations between CRT vertical retrace cycles (to avoid odd effects). So I will stick with looking for the code related to the sensible approach.  
   
-I think the palette entries originally altered a DAC chip's settings (presumably its now emulated via a buffer). Not sure on the maths of how the DAC worked.  
+I think the palette entries originally altered a DAC chip's settings (presumably its now emulated via a buffer). I am not sure on the maths of how the DAC worked.  
   - The highest rgb intensity value was 63, but on a modern display its 255  
   - However 63 (11 1111) << 2 == 252 (1111 1100). 
   - So full VGA mode 13h intensity is less than 255 under standard shift operations.
