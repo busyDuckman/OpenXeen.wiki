@@ -64,6 +64,8 @@ What I learnt:
  * July (16th) 2016, Basic support for MM3.
 ![MM3](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen11.png)
 
+***  
+ * July (17th) 2016, Basic support for MM3.
 So I hope this provides some info on the elusive MM4 palette (no palate like file in the .cc).
 
 vga mode 13h... we meet again. 
@@ -85,7 +87,7 @@ Look around and Bingo!
 One outb to 0x3C8, followed by 768 (256*3) outb's to 0x3C9  
 But AL is 00 in all cases. This is code to blank the screen.  
 
-Looking back in the 4gb file i find the code is definalt just writting 0's
+Looking back in the 4gb file i find the code is definalt just writting 0's  
     9AF9:00001200  lodsb        EAX:00000000 EBX:000003C8 ECX:00000010 EDX:000003C9 ESI:0000003A EDI:00000336 EBP:000001BB ESP:0000FF98 DS:9AF9 ES:9AF9 FS:0000 GS:0000 SS:1A7D CF:0 ZF:0 SF:1 OF:0 AF:0 PF:1 IF:1
     9AF9:00001201  out  dx,al   EAX:00000000 EBX:000003C8 ECX:00000010 EDX:000003C9 ESI:0000003B EDI:00000336 EBP:000001BB ESP:0000FF98 DS:9AF9 ES:9AF9 FS:0000 GS:0000 SS:1A7D CF:0 ZF:0 SF:1 OF:0 AF:0 PF:1 IF:1
     9AF9:00001202  lodsb        EAX:00000000 EBX:000003C8 ECX:00000010 EDX:000003C9 ESI:0000003B EDI:00000336 EBP:000001BB ESP:0000FF98 DS:9AF9 ES:9AF9 FS:0000 GS:0000 SS:1A7D CF:0 ZF:0 SF:1 OF:0 AF:0 PF:1 IF:1
