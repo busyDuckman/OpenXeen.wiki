@@ -131,3 +131,7 @@ Bingo:
 Results...
 ![MM3 pal](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen12.png)
 
+***
+
+ * August(2nd) 2016, The outdoor exploration is coming together.
+![Outdoor Environment Objects](https://github.com/busyDuckman/OpenXeen/blob/master/doco/Dev%20History/openXeen13.png)
